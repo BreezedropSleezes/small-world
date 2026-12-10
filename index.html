@@ -1,124 +1,138 @@
-<!DOCTYPE html>
-<html lang="zh-Hans">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141513">
-  <title>BreezedropSleezes · 体素世界模拟</title>
-  <meta name="description" content="独立开发者 BreezedropSleezes：正在开发一个没有玩家也会持续运转的体素世界。">
-  <link rel="stylesheet" href="site.css?v=6">
-</head>
-<body>
-  <header class="hero" id="top">
-    <div class="hero-media" aria-hidden="true">
-      <picture>
-        <source type="image/webp" srcset="assets/world-800.webp 800w, assets/world-1600.webp 1600w" sizes="100vw">
-        <img src="assets/world-1600.jpg" srcset="assets/world-800.jpg 800w, assets/world-1600.jpg 1600w" sizes="100vw" width="1600" height="900" alt="">
-      </picture>
-    </div>
-
-    <nav class="site-nav" aria-label="主导航">
-      <a class="brand" href="#top">BreezedropSleezes</a>
-      <div class="nav-links">
-        <a href="#now">现在</a>
-        <a href="#resident">居民</a>
-        <a href="#notes">日志</a>
-        <a href="#about">关于</a>
-        <a href="https://github.com/BreezedropSleezes/small-world">GitHub ↗</a>
-      </div>
-    </nav>
-
-    <div class="hero-copy">
-      <p class="hero-kicker">独立开发 · 体素世界模拟</p>
-      <h1>我在开发一个<br><em>自主运转</em>的体素世界。</h1>
-      <p class="hero-lead">在没有玩家持续操作的情况下，居民仍会感到饥饿与疲劳，自行寻找食物、休息并避开危险。世界的时间、温度与物质状态也会继续变化。</p>
-      <p class="hero-status">开发中 · 第二阶段：居民行为</p>
-      <a class="hero-link" href="#now">查看当前进度 <span aria-hidden="true">↓</span></a>
-    </div>
-  </header>
-
-  <main class="page">
-    <section class="section" id="now">
-      <p class="section-kicker">现在</p>
-      <h2>世界模拟已经可以独立运行，居民行为仍在完善。</h2>
-      <p>在没有居民的情况下，物质、时间、昼夜与地形仍能持续运转。居民已经能够感知周围环境、做出决定并执行行动；建造、寻路与材料搬运仍在开发中。</p>
-
-      <dl class="status-list">
-        <div><dt>世界模拟</dt><dd class="is-done">已完成</dd><dd>物质、时间、温度、地形</dd></div>
-        <div><dt>居民智能</dt><dd class="is-active">进行中</dd><dd>需求、感知、决策、行动</dd></div>
-        <div><dt>行为系统</dt><dd class="is-active">进行中</dd><dd>寻路、建造、采集、搬运</dd></div>
-        <div><dt>基础系统</dt><dd class="is-done">已接入</dd><dd>统一时间轴、种子、配置</dd></div>
-      </dl>
-
-      <p class="small">玩家引导将在居民能够稳定生活后加入。</p>
-    </section>
-
-    <figure class="inline-figure">
-      <picture>
-        <source type="image/webp" srcset="assets/village-800.webp 800w, assets/village-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px">
-        <img src="assets/village-1600.jpg" srcset="assets/village-800.jpg 800w, assets/village-1600.jpg 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900" alt="村庄整体的游戏内画面" loading="lazy">
-      </picture>
-      <figcaption>村庄整体 · 世界模拟已可独立运行</figcaption>
-    </figure>
-
-    <section class="section" id="resident">
-      <p class="section-kicker">居民</p>
-      <h2>居民如何自主生活</h2>
-      <p>居民根据需求、环境与已有计划自主选择行动，不依赖玩家逐条指令。每次决策都会转化为具体行动，并通过结果判断目标是否推进。</p>
-      <p>高层模型负责任务选择，具体执行由规则系统与行为配方完成。模型不直接控制每一次动作，模拟仍保持确定性。</p>
-      <a class="inline-link" href="resident.html">查看居民智能的技术结构 <span aria-hidden="true">→</span></a>
-
-      <figure class="inline-figure">
-        <picture>
-          <source type="image/webp" srcset="assets/resident-800.webp 800w, assets/resident-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px">
-          <img src="assets/resident-1600.jpg" srcset="assets/resident-800.jpg 800w, assets/resident-1600.jpg 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900" alt="居民近景的游戏内画面" loading="lazy">
-        </picture>
-        <figcaption>居民近景 · 感知、决策与行动已接入</figcaption>
-      </figure>
-    </section>
-
-    <section class="section" id="notes">
-      <p class="section-kicker">日志</p>
-      <h2>开发日志</h2>
-      <a class="note-row" href="log/2026-11-11.html">
-        <span class="date">2026-11-11</span>
-        <span class="title">技术笔记第三期——寻路系统及相关问题思考</span>
-        <span class="arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="note-row" href="log/2026-10-29.html">
-        <span class="date">2026-10-29</span>
-        <span class="title">技术笔记第二期——性能分析</span>
-        <span class="arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="note-row" href="log/2026-10-26.html">
-        <span class="date">2026-10-26</span>
-        <span class="title">技术笔记第一期——感知系统</span>
-        <span class="arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="note-row" href="log/2026-10-20.html?v=2">
-        <span class="date">2026-10-20</span>
-        <span class="title">阴影抖动与模型漏光修复</span>
-        <span class="arrow" aria-hidden="true">→</span>
-      </a>
-      <a class="note-row" href="log/2026-10-19.html?v=3">
-        <span class="date">2026-10-19</span>
-        <span class="title">第一阶段收尾：居民行为接入</span>
-        <span class="arrow" aria-hidden="true">→</span>
-      </a>
-    </section>
-
-    <section class="section" id="about">
-      <p class="section-kicker">关于</p>
-      <h2>关于我</h2>
-      <p>我是一名独立开发者，正在开发一款以体素世界和自主居民为核心的模拟游戏。项目从世界规则入手，先建立能够独立运转的模拟，再引入玩家参与。</p>
-      <p>我负责设计方向、规则定义与验收；实现使用 Unity 和 C#，AI 辅助代码起草、资料检索与重复检查。</p>
-      <p>如果你也在从事模拟、智能体或体素方向的工作，欢迎通过 <a href="https://github.com/BreezedropSleezes">GitHub</a> 联系我。</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <span>© 2026 BreezedropSleezes</span>
-    <a href="#top">回到顶部 ↑</a>
-  </footer>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141513">
+  <title>BreezedropSleezes · 体素世界模拟</title>
+  <meta name="description" content="独立开发者 BreezedropSleezes：正在开发一个没有玩家也会持续运转的体素世界。">
+  <link rel="stylesheet" href="site.css?v=10">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero-media" aria-hidden="true">
+      <picture>
+        <source type="image/webp" srcset="assets/world-800.webp 800w, assets/world-1600.webp 1600w" sizes="100vw">
+        <img src="assets/world-1600.jpg" srcset="assets/world-800.jpg 800w, assets/world-1600.jpg 1600w" sizes="100vw" width="1600" height="900" alt="">
+      </picture>
+    </div>
+
+    <nav class="site-nav" aria-label="主导航">
+      <a class="brand" href="#top">BreezedropSleezes</a>
+      <div class="nav-links">
+        <a href="#now">现在</a>
+        <a href="#resident">居民</a>
+        <a href="#notes">日志</a>
+        <a href="#about">关于</a>
+        <a href="https://github.com/BreezedropSleezes/small-world">GitHub ↗</a>
+      </div>
+    </nav>
+
+    <div class="hero-copy">
+      <p class="hero-kicker">独立开发 · 体素世界模拟</p>
+      <h1>我在开发一个<br><em>自主运转</em>的体素世界。</h1>
+      <p class="hero-lead">在没有玩家持续操作的情况下，居民仍会感到饥饿与疲劳，自行寻找食物、休息并避开危险。世界的时间、温度与物质状态也会继续变化。</p>
+      <p class="hero-status">开发中 · 第二阶段：居民行为</p>
+      <a class="hero-link" href="#now">查看当前进度 <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section" id="now">
+      <p class="section-kicker">现在</p>
+      <h2>世界模拟已经可以独立运行，居民行为仍在完善。</h2>
+      <p>在没有居民的情况下，物质、时间、昼夜与地形仍能持续运转。居民已经能够感知周围环境、做出决定并执行行动；建造、寻路与材料搬运仍在开发中。</p>
+
+      <dl class="status-list">
+        <div><dt>世界模拟</dt><dd class="is-done">已完成</dd><dd>物质、时间、温度、地形</dd></div>
+        <div><dt>居民智能</dt><dd class="is-active">进行中</dd><dd>需求、感知、决策、行动</dd></div>
+        <div><dt>行为系统</dt><dd class="is-active">进行中</dd><dd>寻路、建造、采集、搬运</dd></div>
+        <div><dt>基础系统</dt><dd class="is-done">已接入</dd><dd>统一时间轴、种子、配置</dd></div>
+      </dl>
+
+      <p class="small">玩家引导将在居民能够稳定生活后加入。</p>
+    </section>
+
+    <figure class="inline-figure">
+      <video autoplay muted loop playsinline disablepictureinpicture preload="auto" poster="assets/stage-demo-poster.jpg" width="1280" height="704" aria-label="当前阶段演示">
+        <source src="assets/stage-demo.mp4" type="video/mp4">
+      </video>
+      <figcaption>当前阶段演示</figcaption>
+    </figure>
+
+    <figure class="inline-figure">
+      <picture>
+        <source type="image/webp" srcset="assets/village-800.webp 800w, assets/village-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px">
+        <img src="assets/village-1600.jpg" srcset="assets/village-800.jpg 800w, assets/village-1600.jpg 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900" alt="村庄整体的游戏内画面" loading="lazy">
+      </picture>
+      <figcaption>村庄整体 · 世界模拟已可独立运行</figcaption>
+    </figure>
+
+    <section class="section" id="resident">
+      <p class="section-kicker">居民</p>
+      <h2>居民如何自主生活</h2>
+      <p>居民根据需求、环境与已有计划自主选择行动，不依赖玩家逐条指令。每次决策都会转化为具体行动，并通过结果判断目标是否推进。</p>
+      <p>高层模型负责任务选择，具体执行由规则系统与行为配方完成。模型不直接控制每一次动作，模拟仍保持确定性。</p>
+      <a class="inline-link" href="resident.html">查看居民智能的技术结构 <span aria-hidden="true">→</span></a>
+
+      <figure class="inline-figure">
+        <picture>
+          <source type="image/webp" srcset="assets/resident-800.webp 800w, assets/resident-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 640px">
+          <img src="assets/resident-1600.jpg" srcset="assets/resident-800.jpg 800w, assets/resident-1600.jpg 1600w" sizes="(max-width: 700px) 92vw, 640px" width="1600" height="900" alt="居民近景的游戏内画面" loading="lazy">
+        </picture>
+        <figcaption>居民近景 · 感知、决策与行动已接入</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="notes">
+      <p class="section-kicker">日志</p>
+      <h2>开发日志</h2>
+      <a class="note-row" href="log/2026-11-11.html">
+        <span class="date">2026-11-11</span>
+        <span class="title">技术笔记第三期——寻路系统及相关问题思考</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="note-row" href="log/2026-10-29.html">
+        <span class="date">2026-10-29</span>
+        <span class="title">技术笔记第二期——性能分析</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="note-row" href="log/2026-10-26.html">
+        <span class="date">2026-10-26</span>
+        <span class="title">技术笔记第一期——感知系统</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="note-row" href="log/2026-10-20.html?v=2">
+        <span class="date">2026-10-20</span>
+        <span class="title">阴影抖动与模型漏光修复</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="note-row" href="log/2026-10-19.html?v=3">
+        <span class="date">2026-10-19</span>
+        <span class="title">第一阶段收尾：居民行为接入</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <section class="section" id="about">
+      <p class="section-kicker">关于</p>
+      <h2>关于我</h2>
+      <p>我是一名独立开发者，正在开发一款以体素世界和自主居民为核心的模拟游戏。项目从世界规则入手，先建立能够独立运转的模拟，再引入玩家参与。</p>
+      <p>我负责设计方向、规则定义与验收；实现使用 Unity 和 C#，AI 辅助代码起草、资料检索与重复检查。</p>
+      <p>如果你也在从事模拟、智能体或体素方向的工作，欢迎通过 <a href="https://github.com/BreezedropSleezes">GitHub</a> 联系我。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 BreezedropSleezes</span>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+  <script>
+    document.querySelectorAll("video[autoplay]").forEach((video) => {
+      const tryPlay = () => video.play().catch(() => {});
+      tryPlay();
+      video.addEventListener("canplay", tryPlay);
+    });
+  </script>
+</body>
+</html>

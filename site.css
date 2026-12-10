@@ -253,12 +253,17 @@ h2 {
   margin: 2.5rem 0 0;
 }
 
-.inline-figure img {
+.inline-figure img,
+.inline-figure video {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
+}
+
+.inline-figure video {
+  background: var(--dark);
 }
 
 .inline-figure figcaption {
