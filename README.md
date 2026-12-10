@@ -24,7 +24,7 @@
 - **居民智能**：进行中。需求、感知、决策与行动已经接入；建造、寻路与材料搬运仍在开发。
 - **基础系统**：已接入。统一时间轴、种子与配置。
 
-Windows 版本还没有发布；构建完成后会放在 [Releases](https://github.com/BreezedropSleezes/small-world/releases)。
+Windows 试玩版已发布：**[下载 v0.2.0-alpha (Windows x64)](https://github.com/BreezedropSleezes/small-world/releases/tag/v0.2.0-alpha)**（解压后双击 `SmallWorld.exe` 运行，支持游戏中按 `Esc` 填自己的大模型 Key）。
 
 ## 居民智能
 
